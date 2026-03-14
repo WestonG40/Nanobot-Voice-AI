@@ -1,0 +1,7 @@
+{
+  "name": "Copy of NanoBot Voice AI",
+  "description": "A real-time audio computer nano bot powered by Gemini 3 Flash with interactive voice animations.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
